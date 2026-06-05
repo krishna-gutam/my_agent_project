@@ -29,7 +29,7 @@ MCP_SERVER_CONFIG = {
         "args": [
             "-y", 
             "mcp-remote", 
-            "https://mcp.tavily.com/mcp/?tavilyApiKey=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"
+            "https://mcp.tavily.com/mcp/?tavilyApiKey=<tavily-api-key>"
         ],
         "transport": "stdio"
     }
