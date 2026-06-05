@@ -1,0 +1,5 @@
+{
+  "id": "incremental_coder",
+  "name": "Incremental Coder",
+  "summary": "Use this skill when user explicitly asks you to load incremental coding skill to write code incrementally."
+}
