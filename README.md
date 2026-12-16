@@ -125,11 +125,3 @@ The CLI features a rich terminal interface (powered by `rich` and `prompt_toolki
 ## 🧠 Skills Registry
 
 The agent features a dynamic "Skills Registry." By placing a `manifest.json` and a `rules.md` file in a subfolder within the `./registry` directory, the agent can dynamically load specific instructional prompts at runtime only when a user's query matches that specific domain. This keeps the base system prompt highly performant and contextually lean.
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://www.google.com/search?q=https://github.com/yourusername/ai-coding-agent/issues).
-
-## 📄 License
-
-This project is [MIT](https://choosealicense.com/licenses/mit/) licensed.
